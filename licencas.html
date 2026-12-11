@@ -64,6 +64,13 @@
   <li>Você pode trocar o ffmpeg.exe da pasta de instalação por outra montagem do FFmpeg, se quiser.</li>
 </ul>
 <p>FFmpeg é marca de Fabrice Bellard, criador do projeto FFmpeg.</p>
+<h2>whisper.cpp</h2>
+<p>Transcrição da fala na placa de vídeo AMD ou Intel (pelo Vulkan). É um programa separado (whisper\whisper-cli.exe), que o Cortes apenas chama.</p>
+<ul>
+  <li>Versão: 1.9.5, compilada com Vulkan a partir do código original, sem modificações.</li>
+  <li>Licença: MIT. O texto está em whisper\LICENSE.txt, na pasta de instalação.</li>
+  <li>Código-fonte: <a href="https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.5" rel="noopener">https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.5</a></li>
+</ul>
 <h2>Python e bibliotecas</h2>
 <ul>
   <li>Python 3.12, licença PSF. Texto em python\LICENSE.txt.</li>
@@ -72,12 +79,13 @@
   <li>NumPy, licença BSD.</li>
   <li>FastAPI, Starlette, Uvicorn, Pydantic e as demais bibliotecas de apoio, licenças MIT, BSD ou Apache 2.0.</li>
   <li>PyAV, licença BSD; traz bibliotecas do FFmpeg, com a licença indicada na pasta dela.</li>
-  <li>Bibliotecas de aceleração da NVIDIA (cuBLAS, cuDNN e NVRTC), só no instalador para placa NVIDIA. São da NVIDIA e vão junto sob a licença de redistribuição dela.</li>
+  <li>pywebview, pythonnet e clr-loader (a janela do programa), licença BSD e MIT.</li>
+  <li>Bibliotecas de aceleração da NVIDIA (cuBLAS, cuDNN e NVRTC), usadas quando o PC tem placa NVIDIA. São da NVIDIA e vão junto sob a licença de redistribuição dela.</li>
 </ul>
 <p>O texto da licença de cada biblioteca está na pasta python\Lib\site-packages, dentro da pasta "dist-info" de cada uma.</p>
 <h2>Modelos</h2>
 <ul>
-  <li>Whisper (OpenAI), convertido para o faster-whisper: transforma fala em texto. Licença MIT. É baixado do Hugging Face na primeira análise.</li>
+  <li>Whisper (OpenAI), convertido para o faster-whisper e para o whisper.cpp: transforma fala em texto. Licença MIT. É baixado do Hugging Face na primeira análise.</li>
   <li>Silero VAD: encontra os trechos com fala. Licença MIT.</li>
   <li>YuNet (OpenCV Zoo): encontra o rosto para achar a webcam na gravação. Licença MIT. Autores: Shiqi Yu, Wei Wu e colaboradores.</li>
   <li>CAM++ (projeto 3D-Speaker, Alibaba; arquivo distribuído pelo projeto sherpa-onnx): reconhece a sua voz. Licença Apache 2.0.</li>
